@@ -17,7 +17,7 @@ const {
 } = require("discord.js");
 
 // ===== CONFIG =====
-const TOKEN = process.env.TOKEN;;
+const TOKEN = process.env.TOKEN;
 const CLIENT_ID = "1500578634627420301";
 // ===================
 
