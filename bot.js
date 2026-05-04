@@ -17,7 +17,7 @@ const {
 } = require("discord.js");
 
 // ===== CONFIG =====
-const TOKEN = "MTUwMDU3ODYzNDYyNzQyMDMwMQ.Gd28FI.3Y4GYDEiiXvbNob6z_-RX6Vw-49ve61XbuqaxM";
+const TOKEN = process.env.TOKEN;;
 const CLIENT_ID = "1500578634627420301";
 // ===================
 
